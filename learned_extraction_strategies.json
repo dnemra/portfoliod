@@ -1,0 +1,166 @@
+{
+  "sites": {
+    "balfourbeattycommunities.com/our-communities": {
+      "address_count": 69,
+      "host": "balfourbeattycommunities.com",
+      "organization_name": "Balfour Beatty",
+      "path": "/our-communities",
+      "result_count": 69,
+      "strategies": [
+        "LeaseLabs property API",
+        "Listing card address"
+      ],
+      "updated_at": "2026-05-27T21:37:20Z",
+      "url": "https://www.balfourbeattycommunities.com/our-communities"
+    },
+    "cardinalgroup.com/portfolio": {
+      "address_count": 92,
+      "host": "cardinalgroup.com",
+      "organization_name": "Cardinal Group Management",
+      "path": "/portfolio",
+      "result_count": 164,
+      "strategies": [
+        "Cardinal external property website address",
+        "Cardinal portfolio card"
+      ],
+      "updated_at": "2026-05-27T20:43:44Z",
+      "url": "https://cardinalgroup.com/portfolio/"
+    },
+    "cushmanwakefield.com/en/united-states/properties/lease": {
+      "address_count": 3076,
+      "host": "cushmanwakefield.com",
+      "organization_name": "Cushman & Wakefield",
+      "path": "/en/united-states/properties/lease",
+      "result_count": 3076,
+      "strategies": [
+        "Cushman Coveo lease property"
+      ],
+      "updated_at": "2026-05-28T06:12:29Z",
+      "url": "https://www.cushmanwakefield.com/en/united-states/properties/lease"
+    },
+    "essexapartmenthomes.com/apartments": {
+      "address_count": 254,
+      "host": "essexapartmenthomes.com",
+      "organization_name": "Essex Property Trust",
+      "path": "/apartments",
+      "result_count": 254,
+      "strategies": [
+        "Essex communities API"
+      ],
+      "updated_at": "2026-05-27T20:05:47Z",
+      "url": "https://www.essexapartmenthomes.com/apartments"
+    },
+    "fpamf.com/": {
+      "address_count": 4,
+      "host": "fpamf.com",
+      "organization_name": "FPA Multifamily",
+      "path": "/",
+      "result_count": 6,
+      "strategies": [
+        "FPA current portfolio card"
+      ],
+      "updated_at": "2026-05-27T20:08:08Z",
+      "url": "https://www.fpamf.com/"
+    },
+    "gid.com/properties": {
+      "address_count": 115,
+      "host": "gid.com",
+      "organization_name": "GID",
+      "path": "/properties",
+      "result_count": 138,
+      "strategies": [
+        "GID external property website address",
+        "GID property card"
+      ],
+      "updated_at": "2026-05-27T20:36:52Z",
+      "url": "https://gid.com/properties/"
+    },
+    "greystar.com/": {
+      "address_count": 1338,
+      "host": "greystar.com",
+      "organization_name": "Greystar",
+      "path": "/",
+      "result_count": 1338,
+      "strategies": [
+        "Greystar embedded listing data",
+        "Listing card address"
+      ],
+      "updated_at": "2026-05-28T06:05:11Z",
+      "url": "https://www.greystar.com/"
+    },
+    "harborgroupint.com/portfolio": {
+      "address_count": 0,
+      "host": "harborgroupint.com",
+      "organization_name": "Harbor Group International",
+      "path": "/portfolio",
+      "result_count": 10,
+      "strategies": [
+        "Harbor Group portfolio card"
+      ],
+      "updated_at": "2026-05-27T20:06:00Z",
+      "url": "https://harborgroupint.com/portfolio"
+    },
+    "liverangewater.com/find-your-home": {
+      "address_count": 261,
+      "host": "liverangewater.com",
+      "organization_name": "RangeWater Real Estate",
+      "path": "/find-your-home",
+      "result_count": 261,
+      "strategies": [
+        "RangeWater map marker"
+      ],
+      "updated_at": "2026-05-27T20:05:39Z",
+      "url": "https://liverangewater.com/find-your-home"
+    },
+    "pegasusresidential.com/communities": {
+      "address_count": 206,
+      "host": "pegasusresidential.com",
+      "organization_name": "Communities",
+      "path": "/communities",
+      "result_count": 206,
+      "strategies": [
+        "Embedded JSON address data",
+        "Inline JSON script data"
+      ],
+      "updated_at": "2026-05-27T21:39:30Z",
+      "url": "https://www.pegasusresidential.com/communities"
+    },
+    "related.com/our-company/properties": {
+      "address_count": 0,
+      "host": "related.com",
+      "organization_name": "Related Companies",
+      "path": "/our-company/properties",
+      "result_count": 325,
+      "strategies": [
+        "Related property card"
+      ],
+      "updated_at": "2026-05-27T20:08:48Z",
+      "url": "https://www.related.com/our-company/properties"
+    },
+    "spiadvisory.com/portfolio-maps": {
+      "address_count": 31,
+      "host": "spiadvisory.com",
+      "organization_name": "SPI Advisory, LLC",
+      "path": "/portfolio-maps",
+      "result_count": 31,
+      "strategies": [
+        "Google My Maps KML"
+      ],
+      "updated_at": "2026-05-27T20:05:23Z",
+      "url": "https://www.spiadvisory.com/portfolio-maps"
+    },
+    "udr.com/search-apartments": {
+      "address_count": 170,
+      "host": "udr.com",
+      "organization_name": "UDR",
+      "path": "/search-apartments",
+      "result_count": 170,
+      "strategies": [
+        "UDR market community card"
+      ],
+      "updated_at": "2026-05-27T20:05:59Z",
+      "url": "https://www.udr.com/search-apartments/"
+    }
+  },
+  "version": 1
+}
